@@ -2,9 +2,9 @@
 
 Gem::Specification.new do |spec|
   spec.name          = "noon"
-  spec.version       = "0.2.12"
+  spec.version       = "0.2.13"
   spec.authors       = ["dabumana"]
-  spec.email         = ["a310n@pm.me"]
+  spec.email         = ["info@not-a.xyz"]
   spec.summary       = "Blog"
   spec.homepage      = "https://not-a.xyz"
   spec.license       = "MIT"
@@ -18,8 +18,8 @@ Gem::Specification.new do |spec|
   spec.add_runtime_dependency "jekyll-sass-converter", "~> 3.1.0"
   spec.add_runtime_dependency "jekyll-archives", "~> 2.3.0"
   spec.add_runtime_dependency "terminal-table", "~> 3.0.2"
-  spec.add_runtime_dependency "bundler", "~> 4.0.14"
+  spec.add_runtime_dependency "bundler", "~> 4.1.4"
   spec.add_runtime_dependency "rake", "~> 13.4.2"
-  spec.add_development_dependency "bundler", "~> 4.0.14"
+  spec.add_development_dependency "bundler", "~> 4.1.4"
   spec.add_development_dependency "rake", "~> 13.4.2"
 end
